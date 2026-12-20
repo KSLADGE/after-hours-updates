@@ -1,5 +1,5 @@
 {
-  "thai": "🌴 After Hours 1.0.20 มาแล้ว! preset Bogdy ต่ำ/กลาง/สูง/ปรับเอง • รุ่นเก่ากดอัปเดตแอปแล้วเปิดใหม่ ไม่ต้องโหลด ZIP ซ้ำ • ใช้ 1.0.20 แล้ว ปิดเกมและ Launcher ของ Engine ก่อนเปิด After Hours ใหม่ • ซับไทย เซฟ แคชและค่าเดิมยังอยู่",
-  "english": "After Hours 1.0.20: new Bogdy Low/Medium/High/Custom presets. Older users: Update app, then reopen—no new full ZIP. On 1.0.20, close the game/engine launcher and reopen After Hours. Thai mods, saves, caches and settings stay.",
-  "expiresUtc": null
+    "english":  "🌴 After Hours 1.0.20 has been updated!\r\nYou can now use Bogdy’s presets—**Low, Medium, or Custom**—by applying them before launching the game. You can also select your screen/TV resolution and refresh rate beforehand.",
+    "thai":  "🌴 After Hours 1.0.20 อัปเดตแล้ว!\n\nเพิ่ม preset ของ Bogdy **ต่ำ / กลาง / สูง / ปรับเอง** ตั้งค่าก่อนเข้าเกมง่ายขึ้น พร้อมเลือกความละเอียดจอ/ทีวี และปุ่มคืนค่าก่อนแก้\n\r\nจอกว้างเกิน1920x1080 ให้เล่นโหมดwindow แล้วกดขยายจอ",
+    "expiresUtc":  null
 }
