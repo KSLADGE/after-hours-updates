@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "updatedUtc": "2026-12-20T09:59:08.0253098Z",
+  "items": [
+    {
+      "id": "rockstar-score",
+      "kind": "gta6",
+      "date": "2026-12-11",
+      "source": "Rockstar Games",
+      "url": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
+      "thaiTitle": "เพลงประกอบ GTA VI โดย Justice เปิดให้ฟังแล้ว",
+      "englishTitle": "GTA VI original score by Justice is out",
+      "thaiSummary": "Rockstar ประกาศเปิดให้ฟัง Original Score ของ GTA VI อ่านรายละเอียดและช่องทางฟังจาก Newswire ทางการได้ที่ต้นฉบับ",
+      "englishSummary": "Rockstar has announced the GTA VI original score by Justice. Open the official Newswire post for details and listening links."
+    },
+    {
+      "id": "dev-vodka",
+      "kind": "dev",
+      "version": "v0.8.1",
+      "date": "2026-12-19",
+      "source": "VODKA",
+      "url": "https://github.com/skuza-oss/vodka/releases/tag/v0.8.1",
+      "thaiTitle": "VODKA 0.8.1 แก้ Launcher และจอ Ultrawide",
+      "englishTitle": "VODKA 0.8.1 fixes launcher startup and ultrawide resolution",
+      "thaiSummary": "รุ่นนี้แก้การเปิด Launcher เมื่อมี DLL ม็อดอยู่ข้างตัวรัน และแก้ความละเอียด Auto บนจอกว้าง ผู้พัฒนาระบุว่า shader และ runtime ไม่เปลี่ยนจาก 0.8.0",
+      "englishSummary": "This release fixes launcher startup around mod proxy DLLs and Auto resolution on ultrawide displays. The developer reports no shader or runtime changes from 0.8.0.",
+      "image": "https://opengraph.githubassets.com/9e57b2b0cd22ae4e7b5761dd07da8a3a6b3590dee2b16721afbe60c2a0ac617f/skuza-oss/vodka/releases/tag/v0.8.1"
+    },
+    {
+      "id": "settings-presets",
+      "kind": "settings",
+      "date": "",
+      "source": "After Hours",
+      "action": "guide",
+      "thaiTitle": "เลือก Preset หรือปรับภาพด้วยตัวเอง",
+      "englishTitle": "Choose a preset or keep your own graphics settings",
+      "thaiSummary": "Preset ใน After Hours เลือกความละเอียด 720p, 900p หรือ 1080p สำหรับ VODKA ถ้าต้องการปรับละเอียด ให้เปิดตั้งค่าขั้นสูงและคงโหมดปรับเองเพื่อใช้ค่าที่บันทึกไว้",
+      "englishSummary": "After Hours presets select 720p, 900p or 1080p for VODKA. Open Advanced settings for detailed controls and keep Custom selected to use your saved settings.",
+      "guideTopic": "graphics",
+      "image": "range.png"
+    },
+    {
+      "id": "settings-fg",
+      "kind": "settings",
+      "date": "",
+      "source": "After Hours",
+      "action": "guide",
+      "thaiTitle": "ภาพซ้อนหรือกระพริบเมื่อเปิด Frame Generation",
+      "englishTitle": "Compare frame generation when you see ghosting or flicker",
+      "thaiSummary": "ใช้ฉากและเส้นทางเดิม เปรียบเทียบตอนเปิดกับปิด FG แล้วเปลี่ยนทีละค่า จด FPS พื้นฐานแยกจากเฟรมที่สร้างเพิ่ม เพื่อดูว่าการตั้งค่าใดเหมาะกับเครื่องคุณ",
+      "englishSummary": "Compare FG on and off on the same scene and route, changing one setting at a time. Record base FPS separately from generated frames when comparing results.",
+      "guideTopic": "problems",
+      "image": "jet-ski.png"
+    },
+    {
+      "id": "settings-saves",
+      "kind": "settings",
+      "date": "",
+      "source": "After Hours",
+      "action": "guide",
+      "thaiTitle": "มีเกมและเซฟเดิมอยู่แล้ว เริ่มตรงไหน",
+      "englishTitle": "Reuse your existing game folder and saves",
+      "thaiSummary": "เลือก Launcher แล้วใช้ปุ่มเลือกโฟลเดอร์เกมเดิม จากนั้นกดค้นหาเซฟเดิมและเลือกโฟลเดอร์ saves ตรวจพาธต้นทางและปลายทางก่อนนำเข้า คู่มือมีตัวอย่างพาธให้ทำตาม",
+      "englishSummary": "Choose a launcher and select your existing game folder. Use Find existing saves and select the saves folder, checking source and destination paths before importing. The guide includes path examples.",
+      "guideTopic": "saves"
+    }
+  ]
+}
