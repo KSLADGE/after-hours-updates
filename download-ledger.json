@@ -1,0 +1,85 @@
+{
+    "schema":  1,
+    "repository":  "KSLADGE/after-hours-updates",
+    "metric":  "github-full-zip-download-events",
+    "historicalIncomplete":  true,
+    "updatedUtc":  "2026-12-20T17:14:39.4061003Z",
+    "verifiedMinimum":  67,
+    "assets":  [
+                   {
+                       "id":  "904224557",
+                       "name":  "After-Hours-1.0.5-Windows-TH-F1.zip",
+                       "maximum":  9,
+                       "source":  "recorded-github-count"
+                   },
+                   {
+                       "id":  "904425428",
+                       "name":  "After-Hours-1.0.6-Windows-TH-F1.zip",
+                       "maximum":  2,
+                       "source":  "recorded-github-count"
+                   },
+                   {
+                       "id":  "904462832",
+                       "name":  "After-Hours-1.0.7-Windows-TH-F1.zip",
+                       "maximum":  14,
+                       "source":  "recorded-github-count"
+                   },
+                   {
+                       "id":  "906818177",
+                       "name":  "After-Hours-1.0.11-Windows-TH-F1.zip",
+                       "maximum":  26,
+                       "source":  "recorded-github-count"
+                   },
+                   {
+                       "id":  "908768871",
+                       "name":  "After-Hours-1.0.12-Windows-TH-F1.zip",
+                       "maximum":  2,
+                       "source":  "recorded-github-count"
+                   },
+                   {
+                       "id":  "908919004",
+                       "name":  "After-Hours-1.0.13-Windows-TH-F1.zip",
+                       "maximum":  0,
+                       "source":  "recorded-github-count"
+                   },
+                   {
+                       "id":  "909114919",
+                       "name":  "After-Hours-1.0.15-Windows-TH-F1.zip",
+                       "maximum":  9,
+                       "source":  "recorded-github-count"
+                   },
+                   {
+                       "id":  "911312766",
+                       "name":  "After-Hours-1.0.18-Windows-TH-F1.zip",
+                       "maximum":  2,
+                       "source":  "recorded-github-count"
+                   }
+               ],
+    "floors":  [
+                   {
+                       "name":  "After-Hours-1.0.10-Windows-TH-F1.zip",
+                       "minimum":  3,
+                       "source":  "verified-historical-floor"
+                   },
+                   {
+                       "name":  "After-Hours-1.0.11-Windows-TH-F1.zip",
+                       "minimum":  26,
+                       "source":  "verified-historical-floor"
+                   },
+                   {
+                       "name":  "After-Hours-1.0.12-Windows-TH-F1.zip",
+                       "minimum":  2,
+                       "source":  "verified-historical-floor"
+                   },
+                   {
+                       "name":  "After-Hours-1.0.13-Windows-TH-F1.zip",
+                       "minimum":  0,
+                       "source":  "verified-historical-floor"
+                   },
+                   {
+                       "name":  "After-Hours-1.0.15-Windows-TH-F1.zip",
+                       "minimum":  4,
+                       "source":  "verified-historical-floor"
+                   }
+               ]
+}
