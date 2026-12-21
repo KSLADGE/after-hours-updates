@@ -3,8 +3,8 @@
     "repository":  "KSLADGE/after-hours-updates",
     "metric":  "github-full-zip-download-events",
     "historicalIncomplete":  true,
-    "updatedUtc":  "2026-12-21T08:23:15.7599886Z",
-    "verifiedMinimum":  83,
+    "updatedUtc":  "2026-12-21T08:56:06.2935423Z",
+    "verifiedMinimum":  85,
     "assets":  [
                    {
                        "id":  "904224557",
@@ -112,6 +112,12 @@
                        "id":  "914427615",
                        "name":  "After-Hours-1.0.20-Windows-TH-F1.zip",
                        "maximum":  4,
+                       "source":  "recorded-github-count"
+                   },
+                   {
+                       "id":  "914783632",
+                       "name":  "After-Hours-1.0.20-Windows-TH-F1.zip",
+                       "maximum":  2,
                        "source":  "recorded-github-count"
                    }
                ],
