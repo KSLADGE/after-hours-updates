@@ -1,5 +1,5 @@
 {
-  "thai": "After Hours 1.0.20: รวมตั้งค่าก่อนเล่น เพิ่ม Low 60 FPS ของ LARP4.7.4 พร้อมสำรอง/คืนค่าและนำเข้า FightClubVI • ปิดเกมแล้วเปิดแอปใหม่เพื่ออัปเดต ไม่ต้องโหลด ZIP ซ้ำ เลือกใช้ preset เอง ไม่อัป Engine อัตโนมัติ มอด ซับไทย เซฟและแคชยังอยู่",
-  "english": "After Hours 1.0.20: unified pre-play graphics, LARP4.7.4 Low+60 FPS cap with backup/restore, FightClubVI folder import. Close game and reopen app to update. No repeat ZIP or automatic preset/engine update. Mods, Thai, saves and caches stay.",
+  "thai": "After Hours 1.0.20: รวมตั้งค่าก่อนเล่น เพิ่ม Low + เพดาน 60 FPS สำหรับ LARP 4.7.4 พร้อมสำรอง/คืนค่า • ผู้ใช้เดิมปิดเกมแล้วเปิด After Hours ใหม่เพื่ออัปเดต ไม่ต้องโหลด ZIP ซ้ำ! ติดตั้งใหม่โหลด ZIP ตัวเต็มอันเดียว มอด ซับไทย เซฟและแคชเดิมยังอยู่",
+  "english": "After Hours 1.0.20: unified Game settings + optional LARP 4.7.4 Low/60 FPS cap, backup and restore. Existing users: close game and reopen After Hours to update. No repeat ZIP! New users: one full ZIP. Mods, Thai, saves and caches stay.",
   "expiresUtc": null
 }
