@@ -1,5 +1,5 @@
 {
-  "thai": "After Hours 1.0.20: Night Highway Neon + คลังมอด 37 รายการ (7 แพ็ก / 30 แหล่ง) ค้นหา GitHub และนำเข้า DLL/ASI/Luau ได้ • ปิดเกมและตัวเล่น แล้วเปิด After Hours ใหม่เพื่ออัปเดต ไม่ต้องโหลด ZIP ซ้ำ เก็บมอด ซับไทย เซฟ แคชและค่าเดิม",
-  "english": "After Hours 1.0.20: Night Highway Neon + Mod Hub: 37 entries (7 managed / 30 sources), GitHub search and DLL/ASI/Luau import. Close game/runner and reopen to update. No repeat ZIP. Mods, Thai, saves, caches and settings stay.",
+  "thai": "After Hours 1.0.20: รวมตั้งค่าก่อนเล่น เพิ่ม Low 60 FPS ของ LARP4.7.4 พร้อมสำรอง/คืนค่าและนำเข้า FightClubVI • ปิดเกมแล้วเปิดแอปใหม่เพื่ออัปเดต ไม่ต้องโหลด ZIP ซ้ำ เลือกใช้ preset เอง ไม่อัป Engine อัตโนมัติ มอด ซับไทย เซฟและแคชยังอยู่",
+  "english": "After Hours 1.0.20: unified pre-play graphics, LARP4.7.4 Low+60 FPS cap with backup/restore, FightClubVI folder import. Close game and reopen app to update. No repeat ZIP or automatic preset/engine update. Mods, Thai, saves and caches stay.",
   "expiresUtc": null
 }
