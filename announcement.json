@@ -1,5 +1,5 @@
 {
-  "thai": "After Hours 1.0.20: เพิ่มมอดจากคลัง/ไฟล์ภายนอกชัดขึ้น ซับไทยมีปุ่มอัปเดตตัวโหลดแบบไม่มี Menyoo • ปิดเกมแล้วเปิดแอปใหม่เพื่ออัปเดต Launcher ไม่ต้องโหลด ZIP ซ้ำ Engine/มอดเลือกอัปเอง เก็บซับไทย เซฟ แคชและค่าเดิม",
-  "english": "After Hours 1.0.20: clearer catalog/external mod import + optional Thai host update without Menyoo. Close game and reopen app for the launcher update; no repeat ZIP. Engine/mod updates stay manual. Thai, saves, caches and settings stay.",
+  "thai": "After Hours บิลด์ 17: กดติดตั้งมอดจากคลังได้ตรงปุ่ม เตรียมตัวโหลดให้อัตโนมัติ แก้ปุ่มรายละเอียด คนใช้เดิมปิดแล้วเปิดแอปเพื่ออัปเดต ไม่ต้องโหลด ZIP ซ้ำ เก็บซับไทย เซฟและค่าเดิมไว้ Engine/มอดเลือกติดตั้งเอง",
+  "english": "After Hours build 17: direct mod installation with automatic dependency setup and corrected Details buttons. Reopen the app to update; no repeat full ZIP needed. Thai, saves and settings stay. Engines/mods remain optional.",
   "expiresUtc": null
 }
