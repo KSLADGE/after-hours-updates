@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-22T15:25:00Z",
+  "items": [
+    {
+      "id": "hub-cockpit-hud-v1021",
+      "category": "hub",
+      "buildId": "",
+      "titleTh": "After Hours v1.0.21 (Build 18) อัปเกรด Night Highway Neon Cockpit HUD + กระดิ่งแจ้งเตือน",
+      "titleEn": "After Hours v1.0.21 (Build 18) Night Highway Neon Cockpit HUD & Notification Bell",
+      "summaryTh": "ย้ายแถบนำทางขึ้น Top Bar แบบ Dark Glass พร้อมระบบแคชข่าว ETag, คลังมอดค้นหาสด และปุ่มสุขภาพระบบแบบอ่านอย่างเดียว ไม่แตะเซฟหรือแคชเดิม",
+      "summaryEn": "Upgraded to a dark-glass top command bar with ETag news caching, live mod discovery, and read-only system health without touching saves or caches.",
+      "imageUrl": "",
+      "url": "https://github.com/KSLADGE/after-hours-updates",
+      "publishedAt": "2026-12-22T15:20:00Z",
+      "priority": true
+    },
+    {
+      "id": "dev-extreme-amd-v1",
+      "category": "dev",
+      "buildId": "extreme-amd",
+      "titleTh": "รองรับตัวเล่น Extreme (AMD 8GB) v1 แยกโฟลเดอร์เซฟและแคชอิสระ",
+      "titleEn": "Extreme (AMD 8GB) v1 launcher added with isolated saves and cache",
+      "summaryTh": "เพิ่มโปรไฟล์ Extreme สำหรับการ์ดจอ AMD Radeon 8GB พร้อมตรวจ SHA-256 ก่อนติดตั้ง และแยกโฟลเดอร์ runtime/data/cache ออกจากตัวเล่นอื่นทั้งหมด",
+      "summaryEn": "Added Extreme profile for AMD Radeon 8GB with SHA-256 verification and fully isolated runtime, save and cache folders.",
+      "imageUrl": "",
+      "url": "https://github.com/extremista13/extreme/releases",
+      "publishedAt": "2026-12-22T14:55:00Z",
+      "priority": true
+    },
+    {
+      "id": "dev-vodka081-thai-guard",
+      "category": "dev",
+      "buildId": "vodka081",
+      "titleTh": "VODKA 0.8.1: เปิดหน้าตัวเล่นปกติเสมอ + ตรวจไฟล์ซับไทยครบทุกชั้น",
+      "titleEn": "VODKA 0.8.1: Native launcher entry & strict Thai subtitle checks",
+      "summaryTh": "ปุ่มเปิด Launcher เปิด vodka-launcher.exe โดยไม่ทับ preset เดิม และสวิตช์ซับไทยเช็กทั้ง gta6_thai.dll, dxgi.dll และสถานะเกมเปิดค้าง",
+      "summaryEn": "Launch always opens vodka-launcher.exe while preserving your preset, and the Thai toggle verifies gta6_thai.dll, dxgi.dll and running processes.",
+      "imageUrl": "",
+      "url": "",
+      "publishedAt": "2026-12-22T14:20:00Z",
+      "priority": true
+    },
+    {
+      "id": "dev-larp-community-status",
+      "category": "dev",
+      "buildId": "larp-community",
+      "titleTh": "Larp Community: เตรียมช่องทางแยกอิสระพร้อมโลโก้ LC ใหม่ (รอรีลีสต้นทาง)",
+      "titleEn": "Larp Community: Isolated slot & new LC emblem ready (awaiting upstream release)",
+      "summaryTh": "แยกโฟลเดอร์ runtime/data/cache ออกจาก LarpCity เดิมเรียบร้อยแล้ว ปัจจุบันต้นทาง GitHub ติด HTTP 451 จึงรอรีลีสทางการโดยไม่เดาลิงก์",
+      "summaryEn": "Isolated runtime/data/cache from LarpCity with the new LC emblem. Upstream GitHub currently returns HTTP 451; no unverified links are guessed.",
+      "imageUrl": "",
+      "url": "",
+      "publishedAt": "2026-12-22T13:45:00Z",
+      "priority": true
+    },
+    {
+      "id": "mods-live-search-sha256",
+      "category": "mods",
+      "buildId": "bogdy",
+      "titleTh": "คลังมอดอัปเกรดค้นหาสด GitHub API + ล็อกตรวจ SHA-256 ทุกแพ็กติดตั้ง",
+      "titleEn": "Mod Garage adds async GitHub live search & strict SHA-256 install guard",
+      "summaryTh": "ค้นหามอดในเครื่องได้ทันทีทุกฟิลด์พร้อมแคช 15 นาที มอดที่ยังไม่ตรวจ SHA-256 จะแสดงป้ายดูต้นทางเท่านั้น ไม่ติดตั้งอัตโนมัติ",
+      "summaryEn": "Instant multi-field local search with 15-minute live query caching. Unverified items display a Source-Only badge and never auto-install.",
+      "imageUrl": "",
+      "url": "https://github.com/letilav0/VISE/releases",
+      "publishedAt": "2026-12-22T13:10:00Z",
+      "priority": true
+    },
+    {
+      "id": "gta6-community-night-highway",
+      "category": "gta6",
+      "buildId": "",
+      "titleTh": "สรุปแนวทางปรับภาพและการจัดการมอดให้ปลอดภัยก่อนเข้าเมือง",
+      "titleEn": "Safe graphics presets and mod workflow checklist before launch",
+      "summaryTh": "แนะนำปิดเกมก่อนสลับมอดหรือแก้ไฟล์ตั้งค่าเสมอ และใช้ปุ่มสุขภาพระบบบนแถบด้านบนเพื่อตรวจความพร้อมของตัวเล่นทั้ง 6 ตัวแบบอ่านอย่างเดียว",
+      "summaryEn": "Always close the game before toggling mods or presets, and use the top bar Health button for a read-only check across all 6 launchers.",
+      "imageUrl": "",
+      "url": "",
+      "publishedAt": "2026-12-22T11:30:00Z",
+      "priority": false
+    }
+  ]
+}
