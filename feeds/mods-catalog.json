@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "feedType": "mods-catalog",
+  "updatedAt": "2026-12-22T15:15:00Z",
+  "ttlMinutes": 30,
+  "source": "local-feed-test",
+  "verified": [
+    {
+      "id": "kerosene",
+      "name": "Kerosene",
+      "author": "ACDevkit",
+      "repo": "letilav0/VISE",
+      "upstreamRepo": "ACDevkit/Kerosene",
+      "source": "https://github.com/ACDevkit/Kerosene",
+      "releaseUrl": "https://github.com/letilav0/VISE/releases",
+      "version": "0.14.0-alpha · VISE 0.9.7",
+      "category": "trainer",
+      "engines": ["vodka081", "larp", "bogdy"],
+      "minVise": "0.9.7",
+      "gameBuild": "1.0.2.1",
+      "tags": ["trainer", "menu", "story", "vise"],
+      "description": {
+        "thai": "เมนูช่วยเล่นและจัดการตัวละคร รถ และโลก (รายการอ้างอิงใน Feed เพื่อทดสอบการกันซ้ำด้วย id)",
+        "english": "Story-mode trainer for characters, vehicles and world (feed reference entry used to verify ID deduplication)."
+      },
+      "discoverOnly": false,
+      "sha256Verified": true,
+      "gameplayVerified": false,
+      "updatedAt": "2026-12-22T12:00:00Z"
+    }
+  ],
+  "discovered": [
+    {
+      "id": "feed-vice-camera-free",
+      "name": "Vice FreeCam Toolkit",
+      "author": "ViceCommunity",
+      "repo": "ViceCommunity/vice-freecam-toolkit",
+      "source": "https://github.com/ViceCommunity/vice-freecam-toolkit",
+      "releaseUrl": "https://github.com/ViceCommunity/vice-freecam-toolkit/releases",
+      "version": "Feed · GitHub",
+      "category": "graphics",
+      "engines": ["vodka081", "larp", "larp-community", "bogdy", "suspect", "extreme-amd"],
+      "minVise": "",
+      "gameBuild": "1.0.2.1",
+      "tags": ["camera", "photo", "freecam", "cinematic", "screenshot"],
+      "description": {
+        "thai": "กล้องอิสระสำหรับถ่ายภาพและมุมกล้องภาพยนตร์ (จาก Feed กลาง · เปิดดูต้นทางเท่านั้น ยังไม่ตรวจ SHA-256)",
+        "english": "Free camera and cinematic screenshot toolkit (central feed discovery item · view source only, SHA-256 not verified)."
+      },
+      "discoverOnly": true,
+      "sha256Verified": false,
+      "gameplayVerified": false,
+      "files": [],
+      "ownedDirectories": [],
+      "video": "",
+      "image": {
+        "file": "",
+        "credit": "ViceCommunity/vice-freecam-toolkit",
+        "unavailable": true
+      },
+      "warning": "ดูต้นทาง · ยังไม่ตรวจ SHA-256 — ไม่ติดตั้งอัตโนมัติ",
+      "updatedAt": "2026-12-22T14:30:00Z"
+    },
+    {
+      "id": "feed-leonida-night-radio",
+      "name": "Leonida Nightwave Radio Pack",
+      "author": "NightHighwayAudio",
+      "repo": "NightHighwayAudio/leonida-nightwave-radio",
+      "source": "https://github.com/NightHighwayAudio/leonida-nightwave-radio",
+      "releaseUrl": "https://github.com/NightHighwayAudio/leonida-nightwave-radio/releases",
+      "version": "Feed · GitHub",
+      "category": "audio",
+      "engines": ["vodka081", "larp", "bogdy", "extreme-amd"],
+      "minVise": "",
+      "gameBuild": "1.0.2.1",
+      "tags": ["radio", "synthwave", "audio", "music", "night"],
+      "description": {
+        "thai": "ชุดคลื่นวิทยุกลางคืนแนว Synthwave สำหรับขับรถในเมือง (จาก Feed กลาง · ยังไม่ตรวจ SHA-256)",
+        "english": "Nighttime synthwave radio pack for cruising (central feed discovery item · SHA-256 not verified)."
+      },
+      "discoverOnly": true,
+      "sha256Verified": false,
+      "gameplayVerified": false,
+      "files": [],
+      "ownedDirectories": [],
+      "video": "",
+      "image": {
+        "file": "",
+        "credit": "NightHighwayAudio/leonida-nightwave-radio",
+        "unavailable": true
+      },
+      "warning": "ดูต้นทาง · ยังไม่ตรวจ SHA-256 — ไม่ติดตั้งอัตโนมัติ",
+      "updatedAt": "2026-12-22T13:10:00Z"
+    },
+    {
+      "id": "gh-5ec710da81997f244acc",
+      "name": "leonida patrol",
+      "author": "Zockernext",
+      "repo": "Zockernext/leonida-patrol",
+      "source": "https://github.com/Zockernext/leonida-patrol",
+      "releaseUrl": "https://github.com/Zockernext/leonida-patrol/releases",
+      "version": "GitHub",
+      "category": "scripts",
+      "engines": ["vodka081", "larp"],
+      "minVise": "",
+      "gameBuild": "",
+      "tags": ["police", "patrol", "career", "scripts"],
+      "description": {
+        "thai": "อาชีพตำรวจ รับแจ้งเหตุ ตรวจรถและจับกุม (ทดสอบกันซ้ำ id กับ mod-discovery.json)",
+        "english": "Police patrol mod (duplicate ID test against mod-discovery.json)."
+      },
+      "discoverOnly": true,
+      "sha256Verified": false,
+      "gameplayVerified": false,
+      "files": [],
+      "ownedDirectories": [],
+      "video": "",
+      "image": {
+        "file": "gh-5ec710da81997f244acc.png",
+        "credit": "Zockernext/leonida-patrol"
+      },
+      "warning": "ดูต้นทาง · ยังไม่ตรวจ SHA-256 — ไม่ติดตั้งอัตโนมัติ",
+      "updatedAt": "2026-12-21T09:43:54Z"
+    }
+  ]
+}
