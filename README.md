@@ -1,43 +1,17 @@
-# # 🌙 After Hour — GTA VI Launcher
+# After Hours Updates
 
-สวัสดีทุกคนครับ!
+หน้ารวมและช่องทางอัปเดต **After Hours** สำหรับ Windows
 
-ผมกำลังพัฒนาโปรเจกต์ **After Hour** ซึ่งเป็นโปรเจกต์รวบรวมเครื่องมือและ Launcher สำหรับ GTA VI โดยมีเป้าหมายให้ทุกคนสามารถเข้าถึง ตั้งค่า และใช้งานได้ง่ายที่สุด โดยเฉพาะผู้เล่นที่ไม่มีความรู้ด้านเทคนิคมากนัก
+## ตัวเล่นหลัก (3 ตัว)
+- **Darner Native** (`NATIVE · อัปเดตใหม่`) — เรนเดอร์ตรงบน PC ลื่นและประหยัด VRAM กว่า (แยก `data/cache` อิสระ)
+- **VODKA (`0.8.1`)** — เลือกโหมดภาพและซับไทยได้
+- **LarpCity (`1.4-amd-rc.2`)** — ปรับรายละเอียดกราฟิกและมอดได้ครบ
 
-**เป้าหมายของโปรเจกต์**
-- ใช้งานง่าย ไม่ซับซ้อน
-- รวมเครื่องมือที่จำเป็นไว้ในที่เดียว
-- รองรับผู้เล่นที่มีสเปกคอมพิวเตอร์แตกต่างกัน
-- ให้ความสำคัญกับประสิทธิภาพและความเสถียร
-- รองรับทั้งภาษาไทยและภาษาอังกฤษ
-- พัฒนาและปรับปรุงอย่างต่อเนื่อง
+## วิธีติดตั้ง / อัปเดต
+- **คนใช้เดิม**: ปิดแอปแล้วเปิด `START-HUB.exe` ใหม่ โปรแกรมจะอัปเดตให้อัตโนมัติ (เซฟ แคช มอด และการตั้งค่าเดิมอยู่ครบ)
+- **คนติดตั้งใหม่**: ดาวน์โหลด `After-Hours-1.0.27-Windows-TH-F1.zip` จาก [Releases](https://github.com/KSLADGE/after-hours-updates/releases/latest) แตกไฟล์ แล้วเปิด `START-HUB.exe`
+- **Darner Native ครั้งแรก**: หากหน้าต่างคอนโซลถามดาวน์โหลดไฟล์ AMD FSR (~85 MB) ให้พิมพ์ `Y` แล้วกด `Enter`
 
-ผมยังเป็นมือใหม่มาก ๆ ในด้านการพัฒนาโปรแกรม และยังมีอีกหลายอย่างที่ต้องเรียนรู้ โปรเจกต์นี้อาจมีข้อผิดพลาดหรือสิ่งที่ต้องปรับปรุงอีกมาก
-
-ยินดีรับทุกคำแนะนำ ข้อเสนอแนะ และความช่วยเหลือจากทุกคนครับ
-
-ขอฝากตัวและฝากโปรเจกต์ After Hour ไว้ด้วยนะครับ 💜
-
-*สร้างขึ้นด้วยความตั้งใจ จากผู้เล่นเพื่อผู้เล่น*
-
-# 🌙 After Hour — GTA VI Launcher
-
-Hello everyone!
-
-I'm currently developing **After Hour**, a community project focused on bringing GTA VI launchers and useful tools together in one place. My goal is to make everything as simple, accessible, and user-friendly as possible, especially for players with limited technical knowledge.
-
-**Project Goals**
-- Simple and user-friendly interface
-- All essential tools in one place
-- Support for different PC hardware configurations
-- Focus on performance and stability
-- Thai and English language support
-- Continuous development and improvements
-
-I'm still very new to software development, and I have a lot to learn. This project is a work in progress, so there may be bugs, limitations, and areas that need improvement.
-
-Any feedback, suggestions, or contributions are greatly appreciated.
-
-Thank you for your support, and I'm happy to be part of this community! 💜
-
-*Built with passion, by a player, for players.*
+## English
+Open `START-HUB.exe` to update automatically (saves, caches, mods, and settings are preserved).
+For fresh installs, download the latest full ZIP from [Releases](https://github.com/KSLADGE/after-hours-updates/releases/latest), extract, and run `START-HUB.exe`.
