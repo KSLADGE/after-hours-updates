@@ -1,5 +1,5 @@
 {
-    "thai":  "After Hours v1.0.28 (Build 25): คืนรายการตัวเล่นเดิมทั้งหมดชั่วคราวระหว่างแก้ปัญหาโหลด Darner Native ปิดแล้วเปิด START-HUB.exe เพื่ออัปเดตกลับได้เลย เซฟ แคช และมอดอยู่ครบ",
-    "english":  "After Hours v1.0.28 (Build 25): Restored all original runners while investigating the Darner Native download issue. Reopen START-HUB.exe to update; saves, caches and mods are preserved.",
+    "thai":  "After Hours v1.0.29 (Build 26): แก้ปัญหาโหลด Darner Native ไม่ได้แล้ว (อนุญาตโดเมน git.gtahub.st พร้อมตรวจ SHA-256) และรวมครบทุกตัวเล่นเดิม ปิดแล้วเปิด START-HUB.exe อัปเดตได้เลย",
+    "english":  "After Hours v1.0.29 (Build 26): Fixed Darner Native download (added git.gtahub.st to trusted host allowlist with SHA-256 check) with all runners included. Reopen START-HUB.exe to update.",
     "expiresUtc":  null
 }
