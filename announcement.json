@@ -1,5 +1,5 @@
 {
-  "thai": "After Hours บิลด์ 17: กดติดตั้งมอดจากคลังได้ตรงปุ่ม เตรียมตัวโหลดให้อัตโนมัติ แก้ปุ่มรายละเอียด คนใช้เดิมปิดแล้วเปิดแอปเพื่ออัปเดต ไม่ต้องโหลด ZIP ซ้ำ เก็บซับไทย เซฟและค่าเดิมไว้ Engine/มอดเลือกติดตั้งเอง",
-  "english": "After Hours build 17: direct mod installation with automatic dependency setup and corrected Details buttons. Reopen the app to update; no repeat full ZIP needed. Thai, saves and settings stay. Engines/mods remain optional.",
-  "expiresUtc": null
+    "thai":  "After Hours v1.0.27 (Build 24): รูปปกใหม่ + เหลือ 3 ตัวเล่นหลัก (Darner Native, VODKA, LarpCity) ชู Darner Native + ซ่อนหน้าข่าว เปิดแอปอัปเดตได้ทันที เซฟ แคช และมอดอยู่ครบ",
+    "english":  "After Hours v1.0.27 (Build 24): New cover art, streamlined to 3 main runners (Darner Native, VODKA, LarpCity) highlighting Darner Native, and removed News tab. Reopen to update; saves, caches and mods are preserved.",
+    "expiresUtc":  null
 }
