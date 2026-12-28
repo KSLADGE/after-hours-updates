@@ -1,5 +1,5 @@
 {
-    "thai":  "After Hours v1.0.30 (Build 27): อัปเดตรูปปกใหม่ + ครบทุกตัวเล่นเดิม และแก้ปัญหาดาวน์โหลด Darner Native เรียบร้อยแล้ว ปิดแล้วเปิด START-HUB.exe เพื่ออัปเดตได้เลย เซฟ แคช และมอดอยู่ครบ",
-    "english":  "After Hours v1.0.30 (Build 27): Updated cover art, includes all runners, and fixed Darner Native download (git.gtahub.st allowlist). Reopen START-HUB.exe to update; saves and mods preserved.",
+    "thai":  "After Hours v1.0.31 (Build 28): แก้ปัญหาเปิดแอปไม่ได้บนเครื่องอื่น (Darner-Thai-Trial.ps1) เรียบร้อยแล้ว เปิด START-HUB.exe อัปเดตอัตโนมัติได้ทันที หรือแตกไฟล์ ZIP ล่าสุดทับของเดิม เซฟและมอดอยู่ครบ",
+    "english":  "After Hours v1.0.31 (Build 28): Fixed Hub startup crash on other PCs (guarded Darner-Thai-Trial.ps1). Reopen START-HUB.exe to auto-update, or extract the latest ZIP over your folder. Saves \u0026 mods preserved.",
     "expiresUtc":  null
 }
