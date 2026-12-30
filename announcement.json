@@ -1,5 +1,5 @@
 {
-    "thai":  "After Hours v1.0.31 (Build 28): แก้ปัญหาเปิดแอปไม่ได้บนเครื่องอื่น (Darner-Thai-Trial.ps1) เรียบร้อยแล้ว เปิด START-HUB.exe อัปเดตอัตโนมัติได้ทันที หรือแตกไฟล์ ZIP ล่าสุดทับของเดิม เซฟและมอดอยู่ครบ",
-    "english":  "After Hours v1.0.31 (Build 28): Fixed Hub startup crash on other PCs (guarded Darner-Thai-Trial.ps1). Reopen START-HUB.exe to auto-update, or extract the latest ZIP over your folder. Saves \u0026 mods preserved.",
+    "thai":  "After Hours v1.0.32 (Build 29): อัปเดต Darner Native v2026.12.28.01, VODKA Legacy 0.10.1 และ Suspect 3.2.0 พร้อมแก้ API เช็กอัปเดตและป้ายรุ่นครบ เปิด START-HUB.exe อัปเดตได้เลย เซฟและมอดอยู่ครบ",
+    "english":  "After Hours v1.0.32 (Build 29): Updated Darner Native v2026.12.28.01, VODKA Legacy 0.10.1, and Suspect 3.2.0 with fixed update APIs and UI labels. Reopen START-HUB.exe to update; saves \u0026 mods preserved.",
     "expiresUtc":  null
 }
