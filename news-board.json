@@ -1,85 +1,167 @@
 {
-  "schema": 1,
-  "updatedUtc": "2026-12-20T18:11:46.349282+00:00",
-  "items": [
-    {
-      "id": "x-plenty888-tomas-2134515110630793596",
-      "kind": "gta6",
-      "date": "2026-12-20",
-      "source": "X · @plenty888",
-      "url": "https://x.com/plenty888/status/2134515110630793596",
-      "thaiTitle": "คลิปชุมชน: เล่น GTA 6 ในบท Tomas",
-      "englishTitle": "Community clip: playing GTA 6 as Tomas",
-      "thaiSummary": "@plenty888 แชร์คลิปเล่นเป็น Tomas ใน GTA 6 ตามคำบรรยายของผู้โพสต์ โพสต์นี้ไม่ได้ระบุชื่อมอด วิธีติดตั้ง หรือการรองรับ PC และ Launcher แต่ละตัว เปิดดูคลิปต้นฉบับบน X ได้จากปุ่มอ่านต่อ",
-      "englishSummary": "@plenty888 shared a clip captioned as playing GTA 6 as Tomas. The post does not provide a mod name, installation steps or PC/launcher compatibility details. Open the original X post to watch the clip.",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2134514885937467392/img/D8J5fQx3IHvpHFbD?format=webp&name=large",
-      "tags": [
-        "GTA6",
-        "community",
-        "character"
-      ]
-    },
-    {
-      "id": "rockstar-score",
-      "kind": "gta6",
-      "date": "2026-12-11",
-      "source": "Rockstar Games",
-      "url": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
-      "thaiTitle": "เพลงประกอบ GTA VI โดย Justice เปิดให้ฟังแล้ว",
-      "englishTitle": "GTA VI original score by Justice is out",
-      "thaiSummary": "Rockstar ประกาศเปิดให้ฟัง Original Score ของ GTA VI อ่านรายละเอียดและช่องทางฟังจาก Newswire ทางการได้ที่ต้นฉบับ",
-      "englishSummary": "Rockstar has announced the GTA VI original score by Justice. Open the official Newswire post for details and listening links."
-    },
-    {
-      "id": "dev-vodka",
-      "kind": "dev",
-      "version": "v0.8.1",
-      "date": "2026-12-19",
-      "source": "VODKA",
-      "url": "https://github.com/skuza-oss/vodka/releases/tag/v0.8.1",
-      "thaiTitle": "VODKA 0.8.1 แก้ Launcher และจอ Ultrawide",
-      "englishTitle": "VODKA 0.8.1 fixes launcher startup and ultrawide resolution",
-      "thaiSummary": "รุ่นนี้แก้การเปิด Launcher เมื่อมี DLL ม็อดอยู่ข้างตัวรัน และแก้ความละเอียด Auto บนจอกว้าง ผู้พัฒนาระบุว่า shader และ runtime ไม่เปลี่ยนจาก 0.8.0",
-      "englishSummary": "This release fixes launcher startup around mod proxy DLLs and Auto resolution on ultrawide displays. The developer reports no shader or runtime changes from 0.8.0.",
-      "image": "https://opengraph.githubassets.com/9e57b2b0cd22ae4e7b5761dd07da8a3a6b3590dee2b16721afbe60c2a0ac617f/skuza-oss/vodka/releases/tag/v0.8.1"
-    },
-    {
-      "id": "settings-presets",
-      "kind": "settings",
-      "date": "",
-      "source": "After Hours",
-      "action": "guide",
-      "thaiTitle": "เลือก Preset หรือปรับภาพด้วยตัวเอง",
-      "englishTitle": "Choose a preset or keep your own graphics settings",
-      "thaiSummary": "Preset ใน After Hours เลือกความละเอียด 720p, 900p หรือ 1080p สำหรับ VODKA ถ้าต้องการปรับละเอียด ให้เปิดตั้งค่าขั้นสูงและคงโหมดปรับเองเพื่อใช้ค่าที่บันทึกไว้",
-      "englishSummary": "After Hours presets select 720p, 900p or 1080p for VODKA. Open Advanced settings for detailed controls and keep Custom selected to use your saved settings.",
-      "guideTopic": "graphics",
-      "image": "range.png"
-    },
-    {
-      "id": "settings-fg",
-      "kind": "settings",
-      "date": "",
-      "source": "After Hours",
-      "action": "guide",
-      "thaiTitle": "ภาพซ้อนหรือกระพริบเมื่อเปิด Frame Generation",
-      "englishTitle": "Compare frame generation when you see ghosting or flicker",
-      "thaiSummary": "ใช้ฉากและเส้นทางเดิม เปรียบเทียบตอนเปิดกับปิด FG แล้วเปลี่ยนทีละค่า จด FPS พื้นฐานแยกจากเฟรมที่สร้างเพิ่ม เพื่อดูว่าการตั้งค่าใดเหมาะกับเครื่องคุณ",
-      "englishSummary": "Compare FG on and off on the same scene and route, changing one setting at a time. Record base FPS separately from generated frames when comparing results.",
-      "guideTopic": "problems",
-      "image": "jet-ski.png"
-    },
-    {
-      "id": "settings-saves",
-      "kind": "settings",
-      "date": "",
-      "source": "After Hours",
-      "action": "guide",
-      "thaiTitle": "มีเกมและเซฟเดิมอยู่แล้ว เริ่มตรงไหน",
-      "englishTitle": "Reuse your existing game folder and saves",
-      "thaiSummary": "เลือก Launcher แล้วใช้ปุ่มเลือกโฟลเดอร์เกมเดิม จากนั้นกดค้นหาเซฟเดิมและเลือกโฟลเดอร์ saves ตรวจพาธต้นทางและปลายทางก่อนนำเข้า คู่มือมีตัวอย่างพาธให้ทำตาม",
-      "englishSummary": "Choose a launcher and select your existing game folder. Use Find existing saves and select the saves folder, checking source and destination paths before importing. The guide includes path examples.",
-      "guideTopic": "saves"
-    }
-  ]
+    "schema":  1,
+    "updatedUtc":  "2026-12-30T04:03:41.8409516Z",
+    "items":  [
+                  {
+                      "id":  "dev-afterhours-1032",
+                      "kind":  "dev",
+                      "version":  "v1.0.32",
+                      "date":  "2026-12-30",
+                      "source":  "After Hours",
+                      "url":  "https://github.com/KSLADGE/after-hours-updates/releases/tag/v1.0.32",
+                      "thaiTitle":  "After Hours v1.0.32: อัปเดต Darner, VODKA Legacy และ Suspect",
+                      "englishTitle":  "After Hours v1.0.32: Updated Darner, VODKA Legacy \u0026 Suspect",
+                      "thaiSummary":  "อัปเดตรุ่นล่าสุด Darner Native v2026.12.28.01, VODKA Legacy v0.10.1 และ VIctory Suspect v3.2.0 พร้อมสลับ API เช็กอัปเดตออกจาก repo เก่าที่ติด HTTP 451",
+                      "englishSummary":  "Updated runner definitions to Darner Native v2026.12.28.01, VODKA Legacy v0.10.1, and VIctory Suspect v3.2.0, switching update APIs off HTTP 451 repos.",
+                      "tags":  [
+                                   "AfterHours",
+                                   "dev",
+                                   "update"
+                               ]
+                  },
+                  {
+                      "id":  "mod-vise-122",
+                      "kind":  "dev",
+                      "version":  "v1.2.2",
+                      "date":  "2026-12-30",
+                      "source":  "VISE",
+                      "url":  "https://github.com/letilav0/VISE/releases/tag/v1.2.2",
+                      "thaiTitle":  "VISE v1.2.2 อัปเดตชุดโหลดมอดและสคริปต์ล่าสุด",
+                      "englishTitle":  "VISE v1.2.2 released",
+                      "thaiSummary":  "ชุดโหลดปลั๊กอิน .asi และ Luau รุ่นล่าสุด v1.2.2 จาก letilav0/VISE ออกวันที่ 30 ธ.ค. 2026",
+                      "englishSummary":  "Latest VISE v1.2.2 plugin loader and Luau bundle from letilav0/VISE, released Dec 30, 2026.",
+                      "tags":  [
+                                   "mod",
+                                   "VISE"
+                               ]
+                  },
+                  {
+                      "id":  "mod-custom-radio-210",
+                      "kind":  "dev",
+                      "version":  "v2.1.0",
+                      "date":  "2026-12-29",
+                      "source":  "GTA6 Custom Radio",
+                      "url":  "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/tag/v2.1.0",
+                      "thaiTitle":  "GTA6 Custom Radio v2.1.0 ออกใหม่แล้ว",
+                      "englishTitle":  "GTA6 Custom Radio v2.1.0 released",
+                      "thaiSummary":  "มอดสถานีวิทยุเพลงส่วนตัว (ไฟล์ในเครื่อง, YouTube, Spotify, Plex, Subsonic) อัปเดตเป็น v2.1.0 แล้ว",
+                      "englishSummary":  "Custom radio station mod (local music, YouTube, Spotify, Plex, Subsonic) updated to v2.1.0.",
+                      "tags":  [
+                                   "mod",
+                                   "radio",
+                                   "audio"
+                               ]
+                  },
+                  {
+                      "id":  "mod-show-me-the-logos-101",
+                      "kind":  "dev",
+                      "version":  "1.0.1",
+                      "date":  "2026-12-27",
+                      "source":  "Show Me The Logos",
+                      "url":  "https://github.com/rubidadium/show-me-the-logos/releases/tag/1.0.1",
+                      "thaiTitle":  "Show Me The Logos 1.0.1 รองรับ Native Runner แล้ว",
+                      "englishTitle":  "Show Me The Logos 1.0.1 adds Native Runner compatibility",
+                      "thaiSummary":  "มอดโลโก้ย่าน/เขตอัปเดตเวอร์ชัน 1.0.1 เพิ่มความเข้ากันได้กับตัวรันแบบ Native",
+                      "englishSummary":  "District logo mod updated to 1.0.1 with Native Runner compatibility.",
+                      "tags":  [
+                                   "mod",
+                                   "native"
+                               ]
+                  },
+                  {
+                      "id":  "mod-taxi-leonida-190",
+                      "kind":  "dev",
+                      "version":  "v1.9.0",
+                      "date":  "2026-12-27",
+                      "source":  "Taxi Leonida",
+                      "url":  "https://github.com/v3ry/taxi-leonida/releases/tag/v1.9.0",
+                      "thaiTitle":  "Taxi Leonida v1.9.0 — Streets of Leonida",
+                      "englishTitle":  "Taxi Leonida v1.9.0 — Streets of Leonida",
+                      "thaiSummary":  "มอดอาชีพขับแท็กซี่ Taxi Leonida อัปเดตเป็น v1.9.0 จาก v3ry/taxi-leonida",
+                      "englishSummary":  "Taxi Leonida career mod updated to v1.9.0 from v3ry/taxi-leonida.",
+                      "tags":  [
+                                   "mod",
+                                   "career"
+                               ]
+                  },
+                  {
+                      "id":  "x-plenty888-tomas-2134515110630793596",
+                      "kind":  "gta6",
+                      "date":  "2026-12-20",
+                      "source":  "X · @plenty888",
+                      "url":  "https://x.com/plenty888/status/2134515110630793596",
+                      "thaiTitle":  "คลิปชุมชน: เล่น GTA 6 ในบท Tomas",
+                      "englishTitle":  "Community clip: playing GTA 6 as Tomas",
+                      "thaiSummary":  "@plenty888 แชร์คลิปเล่นเป็น Tomas ใน GTA 6 ตามคำบรรยายของผู้โพสต์ โพสต์นี้ไม่ได้ระบุชื่อมอด วิธีติดตั้ง หรือการรองรับ PC และ Launcher แต่ละตัว เปิดดูคลิปต้นฉบับบน X ได้จากปุ่มอ่านต่อ",
+                      "englishSummary":  "@plenty888 shared a clip captioned as playing GTA 6 as Tomas. The post does not provide a mod name, installation steps or PC/launcher compatibility details. Open the original X post to watch the clip.",
+                      "image":  "https://pbs.twimg.com/amplify_video_thumb/2134514885937467392/img/D8J5fQx3IHvpHFbD?format=webp\u0026name=large",
+                      "tags":  [
+                                   "GTA6",
+                                   "community",
+                                   "character"
+                               ]
+                  },
+                  {
+                      "id":  "rockstar-score",
+                      "kind":  "gta6",
+                      "date":  "2026-12-11",
+                      "source":  "Rockstar Games",
+                      "url":  "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
+                      "thaiTitle":  "เพลงประกอบ GTA VI โดย Justice เปิดให้ฟังแล้ว",
+                      "englishTitle":  "GTA VI original score by Justice is out",
+                      "thaiSummary":  "Rockstar ประกาศเปิดให้ฟัง Original Score ของ GTA VI อ่านรายละเอียดและช่องทางฟังจาก Newswire ทางการได้ที่ต้นฉบับ",
+                      "englishSummary":  "Rockstar has announced the GTA VI original score by Justice. Open the official Newswire post for details and listening links."
+                  },
+                  {
+                      "id":  "dev-vodka",
+                      "kind":  "dev",
+                      "version":  "v0.8.1",
+                      "date":  "2026-12-19",
+                      "source":  "VODKA",
+                      "url":  "https://github.com/skuza-oss/vodka/releases/tag/v0.8.1",
+                      "thaiTitle":  "VODKA 0.8.1 แก้ Launcher และจอ Ultrawide",
+                      "englishTitle":  "VODKA 0.8.1 fixes launcher startup and ultrawide resolution",
+                      "thaiSummary":  "รุ่นนี้แก้การเปิด Launcher เมื่อมี DLL ม็อดอยู่ข้างตัวรัน และแก้ความละเอียด Auto บนจอกว้าง ผู้พัฒนาระบุว่า shader และ runtime ไม่เปลี่ยนจาก 0.8.0",
+                      "englishSummary":  "This release fixes launcher startup around mod proxy DLLs and Auto resolution on ultrawide displays. The developer reports no shader or runtime changes from 0.8.0.",
+                      "image":  "https://opengraph.githubassets.com/9e57b2b0cd22ae4e7b5761dd07da8a3a6b3590dee2b16721afbe60c2a0ac617f/skuza-oss/vodka/releases/tag/v0.8.1"
+                  },
+                  {
+                      "id":  "settings-presets",
+                      "kind":  "settings",
+                      "date":  "",
+                      "source":  "After Hours",
+                      "action":  "guide",
+                      "thaiTitle":  "เลือก Preset หรือปรับภาพด้วยตัวเอง",
+                      "englishTitle":  "Choose a preset or keep your own graphics settings",
+                      "thaiSummary":  "Preset ใน After Hours เลือกความละเอียด 720p, 900p หรือ 1080p สำหรับ VODKA ถ้าต้องการปรับละเอียด ให้เปิดตั้งค่าขั้นสูงและคงโหมดปรับเองเพื่อใช้ค่าที่บันทึกไว้",
+                      "englishSummary":  "After Hours presets select 720p, 900p or 1080p for VODKA. Open Advanced settings for detailed controls and keep Custom selected to use your saved settings.",
+                      "guideTopic":  "graphics",
+                      "image":  "range.png"
+                  },
+                  {
+                      "id":  "settings-fg",
+                      "kind":  "settings",
+                      "date":  "",
+                      "source":  "After Hours",
+                      "action":  "guide",
+                      "thaiTitle":  "ภาพซ้อนหรือกระพริบเมื่อเปิด Frame Generation",
+                      "englishTitle":  "Compare frame generation when you see ghosting or flicker",
+                      "thaiSummary":  "ใช้ฉากและเส้นทางเดิม เปรียบเทียบตอนเปิดกับปิด FG แล้วเปลี่ยนทีละค่า จด FPS พื้นฐานแยกจากเฟรมที่สร้างเพิ่ม เพื่อดูว่าการตั้งค่าใดเหมาะกับเครื่องคุณ",
+                      "englishSummary":  "Compare FG on and off on the same scene and route, changing one setting at a time. Record base FPS separately from generated frames when comparing results.",
+                      "guideTopic":  "problems",
+                      "image":  "jet-ski.png"
+                  },
+                  {
+                      "id":  "settings-saves",
+                      "kind":  "settings",
+                      "date":  "",
+                      "source":  "After Hours",
+                      "action":  "guide",
+                      "thaiTitle":  "มีเกมและเซฟเดิมอยู่แล้ว เริ่มตรงไหน",
+                      "englishTitle":  "Reuse your existing game folder and saves",
+                      "thaiSummary":  "เลือก Launcher แล้วใช้ปุ่มเลือกโฟลเดอร์เกมเดิม จากนั้นกดค้นหาเซฟเดิมและเลือกโฟลเดอร์ saves ตรวจพาธต้นทางและปลายทางก่อนนำเข้า คู่มือมีตัวอย่างพาธให้ทำตาม",
+                      "englishSummary":  "Choose a launcher and select your existing game folder. Use Find existing saves and select the saves folder, checking source and destination paths before importing. The guide includes path examples.",
+                      "guideTopic":  "saves"
+                  }
+              ]
 }
