@@ -1,5 +1,5 @@
 {
-    "thai":  "After Hours v1.0.34 (Build 31): แก้ปัญหา Portable downloader missing (รวม aria2c.exe ครบทั้งตัวอัปเดตและ ZIP) กดอัปเดตแอปได้ทันที เซฟและมอดอยู่ครบ",
-    "english":  "After Hours v1.0.34 (Build 31): Fixed 'Portable downloader missing' (restored aria2c.exe in both auto-updater & ZIP). Click Update app to fix automatically; saves & mods preserved.",
+    "thai":  "After Hours v1.0.35 (Build 32): หน้าติดตั้งใหม่แบบ 2 ขั้นตอนจบ พร้อมปุ่มโหลดเกมตรง เหลือเฉพาะ 4 ตัวเล่นหลัก (Darner/VODKA/LarpCity/Bogdy) กดอัปเดตแอปได้เลย เซฟและมอดอยู่ครบ",
+    "english":  "After Hours v1.0.35 (Build 32): Simplified 2-step Install page with 1-click game download, streamlined to 4 core launchers (Darner/VODKA/LarpCity/Bogdy). Update now; saves & mods preserved.",
     "expiresUtc":  null
 }
