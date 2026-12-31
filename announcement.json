@@ -1,5 +1,5 @@
 {
-    "thai":  "After Hours v1.0.33 (Build 30): โฉมใหม่ Steam/Playnite, ไอคอน Darner ใหม่, หน้า Home 4 ตัวเล่น, แก้ค้างหน้ามอด และลดขนาดอัปเดตลงกว่าครึ่ง! เปิด START-HUB.exe อัปเดตได้เลย เซฟและมอดอยู่ครบ",
-    "english":  "After Hours v1.0.33 (Build 30): New Steam/Playnite UI, new Darner icon, 4-launcher Home, faster Mods page & half-sized updates! Reopen START-HUB.exe to update; saves & mods preserved.",
+    "thai":  "After Hours v1.0.34 (Build 31): แก้ปัญหา Portable downloader missing (รวม aria2c.exe ครบทั้งตัวอัปเดตและ ZIP) กดอัปเดตแอปได้ทันที เซฟและมอดอยู่ครบ",
+    "english":  "After Hours v1.0.34 (Build 31): Fixed 'Portable downloader missing' (restored aria2c.exe in both auto-updater & ZIP). Click Update app to fix automatically; saves & mods preserved.",
     "expiresUtc":  null
 }
